@@ -1,0 +1,13 @@
+NETWORK WATCH - PS-05
+
+1. Extract this ZIP to a folder on your computer.
+2. Make sure Python 3.11 or newer is installed (your Python 3.14 is suitable).
+3. To use the organisers' original data, copy Synapse_5/data/flows.csv into this project's data folder BEFORE first launch. Otherwise the bundled generated demo CSV is loaded automatically.
+4. On Windows, double-click run_windows.bat. It creates a virtual environment, installs requirements and starts the app.
+5. Open http://localhost:8501 (or the URL printed in the terminal).
+6. Keep the terminal open. Press Ctrl+C in it to stop the app.
+7. Run run_tests_windows.bat to check the backend.
+
+The dashboard stores records in database/network_watch.db. Live Replay is simulated CSV replay, not real packet capture.
+
+Read README.md for architecture, data flow, database tables, test CSV instructions and the judge presentation flow. The judge guide PDF is also included.
